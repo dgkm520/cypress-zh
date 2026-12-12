@@ -1,0 +1,263 @@
+# 英文<TAB>中文。空行与 # 开头的行会被忽略。
+# 匹配方式：文本节点 trim 后全等；或 title/placeholder/aria-label/alt 属性全等。
+Projects	项目
+Recent projects	最近的项目
+No projects matched your search:	没有匹配的项目：
+Add project	添加项目
+Get started by adding your first project below.	先添加第一个项目，开始使用。
+Drag your project directory here or	把项目目录拖到这里，或
+browse manually.	手动选择。
+Project setup	项目设置
+Welcome to Cypress!	欢迎使用 Cypress！
+Pick a project	选择项目
+Create project	创建项目
+Remove project	移除项目
+Search projects	搜索项目
+Project name	项目名称
+Open in IDE	在 IDE 中打开
+Open in Finder	在文件夹中显示
+E2E Testing	端到端测试
+Component Testing	组件测试
+Build and test the entire experience of your application from end-to-end to ensure each flow matches your expectations.	端到端地构建并测试应用的完整流程，确保每一条链路都符合预期。
+Build and test your components from your design system in isolation in order to ensure each state matches your expectations.	把设计系统中的组件单独拿出来构建和测试，确保每种状态都符合预期。
+Not Configured	未配置
+Configured	已配置
+Disabled	已禁用
+Running	运行中
+Choose a browser	选择浏览器
+Choose your preferred browser for E2E testing.	请选择用于端到端测试的浏览器。
+Choose your preferred browser for component testing.	请选择用于组件测试的浏览器。
+Switch testing type	切换测试类型
+Review the differences between each testing type	对比各测试类型的差异
+Learn more	了解更多
+See supported browsers	查看支持的浏览器
+Unsupported browser	不支持的浏览器
+The browser could not be opened.	浏览器无法打开。
+Please wait while we load your project and find browsers installed on your system	正在加载项目并查找本机已安装的浏览器，请稍候……
+Open config file in your IDE	在 IDE 中打开配置文件
+Check your internet connection to pull the latest data from Cypress Cloud.	请检查网络连接，以获取 Cypress 云的最新数据。
+You need to create an organization in Cypress Cloud to continue.	需要先在 Cypress 云中创建组织才能继续。
+Web Browser	浏览器
+Opening browser	正在打开浏览器
+Waiting for browser...	等待浏览器启动……
+Browser error	浏览器错误
+Pick a framework	选择前端框架
+Pick a bundler	选择打包工具
+Front-end framework	前端框架
+Browse third-party frameworks	浏览第三方框架
+Confirm the front-end framework and bundler used in your project.	确认项目使用的前端框架与打包工具。
+Based on your previous selection, the following dependencies are required.	根据你之前的选择，需要安装以下依赖。
+Install dev dependencies	安装开发依赖
+Waiting for you to install the dependencies...	等待你安装依赖……
+You've successfully installed all required dependencies.	所有必需的依赖已安装完成。
+Changes required	需要改动
+Changes required:	需要改动：
+Next step	下一步
+Choose External Editor	选择外部编辑器
+Choose your editor...	选择你的编辑器……
+Select your preference for opening files on your system.	设置本机打开文件时使用的编辑器。
+Profile and logout	个人资料与退出登录
+Profile Settings	个人设置
+Cypress Cloud	Cypress 云
+Connect project	连接项目
+Connect project manually	手动连接项目
+Set up CI	配置 CI
+Configure CI	配置 CI
+Run in CI/CD	在 CI/CD 中运行
+Run tests faster	更快地运行测试
+Run tests faster in CI	在 CI 中更快地运行测试
+Cancel CI runs on test failure	测试失败时取消 CI 运行
+Run spec files in parallel	并行运行测试文件
+Prioritize failed specs to run first	优先运行失败的测试文件
+Ideal for testing integrated flows in CD workflows	适合在 CI/CD 流程里测试完整链路
+Ideal for testing isolated flows and components in CI	适合在 CI 里测试独立流程与组件
+Project access	项目访问权限
+Anyone can view recorded test results.	任何人都可以查看录制结果。
+Only invited users can view recorded test results.	仅受邀用户可以查看录制结果。
+Log in	登录
+Sign up	注册
+Continue	继续
+Continue in your browser	在浏览器中继续
+Cancel	取消
+Back	返回
+Skip	跳过
+Learn More	了解更多
+Need help	需要帮助？
+Need Help	需要帮助？
+Getting started	快速上手
+Best practices	最佳实践
+Testing your app	测试你的应用
+Write your first test	编写第一个测试
+Organizing tests	组织测试
+Docs	文档
+Docs Menu	文档菜单
+Settings	设置
+Choose an option...	请选择……
+No results matched your search:	没有匹配的搜索结果：
+Code Example	代码示例
+Terminal command	终端命令
+Paste this command into your terminal to install the following packages:	把下面的命令粘贴到终端，安装所需依赖：
+Please merge the code below with your existing	请把下面的代码合并到你现有的
+Import components via	通过以下方式引入组件
+To test your components you must	要测试组件，你需要
+Community framework definition problem	社区框架定义存在问题
+This is a community provided definition.	这是社区提供的框架定义。
+Initializing config...	正在初始化配置……
+Login successful	登录成功
+Manage organizations	管理组织
+Pick an organization first	请先选择组织
+Project actions	项目操作
+Previous release highlights	上一版更新亮点
+What's New in Cypress	Cypress 新特性
+Introduction to CI	CI 入门
+Learn the basics of running Cypress in CI.	了解在 CI 中运行 Cypress 的基础知识。
+Optimize your tests in CI by following these guides.	按这些指南优化 CI 中的测试。
+With Smart Orchestration, you'll be able to:	使用智能编排后，你可以：
+with Parallelization	开启并行
+without Parallelization	未开启并行
+You have no internet connection	没有网络连接
+To upgrade to the latest version, first	要升级到最新版本，请先
+install Cypress	安装 Cypress
+Component tests:	组件测试：
+End-to-end tests:	端到端测试：
+First Test	第一个测试
+Best Practices	最佳实践
+Organizing Tests	组织测试
+Testing Your App	测试你的应用
+Set Up CI	配置 CI
+Upgrade	升级
+You're currently running an old version of Cypress. Update to the latest version for the best experience.	当前 Cypress 版本较旧，建议更新到最新版本以获得最佳体验。
+Update to	更新到
+Specs	测试文件
+Runs	运行记录
+Debug	调试
+Spec	测试文件
+Close	关闭
+Create your first spec	创建第一个测试文件
+Since this project looks new, we recommend that you use the specs and tests that we've written for you to get started.	这个项目看起来是新建的，建议先用我们写好的测试文件和用例上手。
+Scaffold example specs	生成示例测试文件
+We'll generate several example specs to help guide you on how to write tests in Cypress.	我们会生成几个示例测试文件，帮你了解如何在 Cypress 中编写用例。
+Create new spec	新建测试文件
+We'll generate a template spec file which can be used to start testing your application.	我们会生成一个模板测试文件，拿来就能开始测试应用。
+If you feel that you're seeing this screen in error, and there should be specs listed here, you likely need to update the spec pattern.	如果你觉得这个页面出现得不正常、这里本该有测试文件，那多半需要修改 spec 匹配规则。
+View spec pattern	查看 spec 匹配规则
+No specs found	没有找到测试文件
+No specs matched your search:	没有匹配的测试文件：
+All E2E Specs	全部端到端测试文件
+E2E specs	端到端测试文件
+Component specs	组件测试文件
+New spec	新建测试文件
+Enter the path for your new spec	输入新测试文件的路径
+Adding specs...	正在添加测试文件……
+Great! We added the following files to your project:	添加成功，已在项目中加入以下文件：
+Great! The spec was successfully added	测试文件已添加成功
+Run 1 spec	运行 1 个测试文件
+No spec has run yet.	还没有运行过测试文件。
+The spec is currently running.	该测试文件正在运行。
+Spec not found	未找到测试文件
+Opening in IDE is disabled because the spec is not found in this project	该测试文件不在当前项目中，无法用 IDE 打开
+Your Spec	你的测试文件
+Your project:	你的项目：
+Couldn't find your project	找不到你的项目
+Desktop notifications	桌面通知
+Notify me when a run completes	运行结束时通知我
+Send a test notification	发送一条测试通知
+Notifications Enabled	通知已开启
+Nice, notifications are enabled!	通知已开启。
+This is a test notification	这是一条测试通知
+Connect your project	连接你的项目
+Connect your project to Cypress Cloud	把项目连接到 Cypress 云
+Connect to Cypress Cloud	连接到 Cypress 云
+Connect a Cypress Cloud project	连接一个 Cypress 云项目
+Reconnect your project	重新连接项目
+Log in to Cypress Cloud	登录 Cypress 云
+Request access	申请访问权限
+Request access to project	申请项目访问权限
+Manage keys	管理密钥
+Set up your organization	设置你的组织
+Join or create an organization in Cypress Cloud to access your projects and recorded test runs.	加入或创建一个组织，即可访问项目和录制记录。
+Record your first run	录制第一次运行
+Record your first test run to Cypress Cloud	把第一次测试运行录制到 Cypress 云
+Copy the command below to record your first run	复制下面的命令，录制第一次运行
+Go to Cypress Cloud to see all runs	到 Cypress 云查看全部运行记录
+View runs in Cypress Cloud	在 Cypress 云查看运行记录
+No runs found for your branch	当前分支没有运行记录
+Latest run passed	最近一次运行通过
+Latest run has been cancelled	最近一次运行已取消
+Latest run is in progress	最近一次运行进行中
+Manually cancelled	已手动取消
+Scheduled to complete in	预计完成还剩
+Scheduled to complete soon	即将完成
+Scheduled to complete...	预计即将完成……
+We found more than 100 runs.	找到超过 100 条运行记录。
+Run has no tests	这次运行没有用例
+No tests	没有用例
+Test results	测试结果
+Cypress Cloud is built for teams who need to do testing at scale.	Cypress 云面向需要大规模测试的团队。
+Optimize and record your CI test runs with Cypress Cloud	用 Cypress 云优化并录制 CI 中的测试运行
+You've reached your monthly test result limit	已达本月测试结果上限
+Beyond data retention	超出数据保留期
+Upgrade plan	升级套餐
+Connect to view your recorded runs	连接后可查看录制记录
+Connect to debug your tests	连接后可调试测试
+Start debugging as soon as your first tests fail	首次失败即开始调试
+You can only debug runs for your most recent commits.	只能调试最近几次提交的运行。
+Test Replay	测试回放
+View Test Replay	查看测试回放
+View Video	查看视频
+View Screenshots	查看截图
+View Log	查看日志
+Commit Author:	提交人：
+Commit Hash:	提交哈希：
+Branch Name:	分支名：
+Run Total Duration:	运行总时长：
+Runs, specs, groups	运行、测试文件、分组
+Runs, specs, groups, test results	运行、测试文件、分组、测试结果
+Quick setup	快速设置
+Read our guide	阅读指南
+Read the Docs	阅读文档
+Keyboard shortcuts	快捷键
+Give feedback	反馈意见
+Contact admin	联系管理员
+Try one of these links instead	试试这些链接
+You seem to have gotten lost...	看起来走错页面了……
+Something went wrong	出了点问题
+Lost connection	连接已断开
+No internet connection	没有网络连接
+No matches	没有匹配项
+Timed out	已超时
+Testing in progress...	正在测试……
+Collapse sidebar	收起侧边栏
+Expand sidebar	展开侧边栏
+Copy to clipboard	复制到剪贴板
+Get code	获取代码
+Enter URL	输入 URL
+Choose a component	选择组件
+No components found	没有找到组件
+Component testing is not set up for this project	该项目尚未配置组件测试
+End-to-end testing is not set up for this project	该项目尚未配置端到端测试
+Not set up	未配置
+All your tests passed.	全部用例通过。
+Well Done!	做得好！
+Hello From Cypress	Cypress 向你问好
+WebKit Support	WebKit 支持
+What is Component Testing?	什么是组件测试？
+What is end-to-end testing?	什么是端到端测试？
+Single tab run mode	单标签运行模式
+Runs all component specs in a single tab, trading spec isolation for faster run mode execution.	在同一个标签页里跑全部组件测试文件，用隔离性换取更快的执行。
+Configure your testing environment with these flags	用这些参数配置测试环境
+We couldn't generate a valid path matching your custom	无法按你的自定义规则生成有效路径
+No files found when searching for the file extension	找不到该扩展名的文件
+Spec Limit	测试文件数量上限
+Run Navigation Limit	运行导航上限
+Retries Strategy	重试策略
+Retries Strategy Options	重试策略选项
+CSP Allow List	CSP 白名单
+Modify obstructive third party code	修改受阻的第三方代码
+Testing preferences	测试偏好
+URL navigation disabled in component testing	组件测试中已禁用 URL 跳转
+That command has no DOM snapshot to pin.	该命令没有可固定的 DOM 快照。
+No command in this test matched that id.	该用例中没有匹配该 id 的命令。
+No snapshot of this command matched that name or index.	该命令没有匹配该名称或序号的快照。
+AUT Snapshot	应用快照
+DOM snapshot	DOM 快照

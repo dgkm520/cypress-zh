@@ -1,0 +1,69 @@
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            target: x86_64-pc-windows-msvc
+            asset: cypress-zh-windows-x64.exe
+            bin: target/x86_64-pc-windows-msvc/release/cypress-zh.exe
+          - os: macos-latest
+            target: aarch64-apple-darwin
+            asset: cypress-zh-macos-arm64
+            bin: target/aarch64-apple-darwin/release/cypress-zh
+          - os: macos-latest
+            target: x86_64-apple-darwin
+            asset: cypress-zh-macos-x64
+            bin: target/x86_64-apple-darwin/release/cypress-zh
+          - os: ubuntu-latest
+            target: x86_64-unknown-linux-gnu
+            asset: cypress-zh-linux-x64
+            bin: target/x86_64-unknown-linux-gnu/release/cypress-zh
+
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+
+      - name: Build
+        run: cargo build --release --target ${{ matrix.target }}
+
+      - name: Package
+        shell: bash
+        run: |
+          mkdir -p dist
+          cp "${{ matrix.bin }}" "dist/${{ matrix.asset }}"
+          ls -lh dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.asset }}
+          path: dist/${{ matrix.asset }}
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    if: startsWith(github.ref, 'refs/tags/')
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
+          generate_release_notes: true

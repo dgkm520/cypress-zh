@@ -1,0 +1,20 @@
+[package]
+name = "cypress-zh"
+version = "0.1.0"
+edition = "2021"
+description = "给 Cypress 桌面客户端加一层中文化，单文件可执行、零依赖、可一键还原"
+license = "MIT"
+repository = "https://github.com/dgkm520/cypress-zh"
+
+[[bin]]
+name = "cypress-zh"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
