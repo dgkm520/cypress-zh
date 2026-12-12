@@ -5,6 +5,7 @@
 //! 以及主进程菜单模板里的 `label:"..."` 字面量。全部可一键还原。
 
 use std::env;
+use std::io::{IsTerminal, Read};
 use std::fs;
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
@@ -30,6 +31,12 @@ fn main() -> ExitCode {
     match cmd.as_str() {
         "help" => {
             usage();
+            // 双击打开（无参数、对着终端）时别一闪而过
+            if argv.is_empty() && std::io::stdin().is_terminal() {
+                println!("\n按回车键退出……");
+                let mut buf = [0u8; 1];
+                let _ = std::io::stdin().read(&mut buf);
+            }
             ExitCode::SUCCESS
         }
         "version" => {
